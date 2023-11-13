@@ -12,6 +12,9 @@ Pack of high quality PBR remastered textures, meshes and lighting rework for Nee
 - [[01 - Guidelines]]
 - [[02 - Project Phases]]
 
+### Utils
+- [[03 - Help Center]]
+
 ### Contact
 - [[Contributors]]
 - [U2RTX Thread](https://discord.com/channels/1028444667789967381/1103377328530276403) at the [RTX Remix Discord Channel]([https://discord.gg/rtxremix](https://discord.gg/rtxremix "https://discord.gg/rtxremix"))
